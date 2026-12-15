@@ -1,0 +1,77 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+.venv/
+.venv-eval/
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+
+# Credentials and private keys
+*.pem
+*.key
+*.pfx
+*.p12
+credentials.json
+secrets.json
+token.json
+
+# Local databases
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+
+# Vector databases and source documents
+data/faiss_store/
+data/raw_pdfs/
+*.faiss
+*.index
+*.pdf
+
+# Model files
+*.safetensors
+*.pt
+*.pth
+*.bin
+.cache/
+models/
+
+# Evaluation runtime files
+.deepeval/
+.ragas/
+evaluation/llm_results/generated_responses.json
+evaluation/llm_results/evaluation_scores.json
+
+# Development tools
+.vscode/
+.idea/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+complete_project.txt
+
+# Distribution
+build/
+dist/
+*.egg-info/
