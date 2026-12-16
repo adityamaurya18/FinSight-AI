@@ -75,3 +75,5 @@ complete_project.txt
 build/
 dist/
 *.egg-info/
+
+.venv-deploy/
